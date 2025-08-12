@@ -1,0 +1,23 @@
+{
+  "name": "aggregator-proto-server",
+  "version": "1.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "start:dev": "nodemon --watch src --exec \"node --enable-source-maps src/index.js\""
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "ethers": "^6.6.0",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.7.0",
+    "helmet": "^6.0.1",
+    "joi": "^17.9.2",
+    "node-cache": "^5.1.2",
+    "winston": "^3.8.2",
+    "morgan": "^1.10.0"
+  }
+}
